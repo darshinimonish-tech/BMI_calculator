@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+h1 {
+  color: #6d28d9;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  margin: 15px 0;
+}
+
+p {
+  color: #666;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #7c3aed;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5b21b6;
+}
+
+.back {
+  background: #64748b;
+}
+
+.back:hover {
+  background: #475569;
+}
+
+.result {
+  font-size: 55px;
+  font-weight: bold;
+  color: #7c3aed;
+  margin: 25px 0;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.note {
+  background: #f3f0ff;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: left;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
